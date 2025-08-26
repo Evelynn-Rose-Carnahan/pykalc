@@ -1,7 +1,7 @@
 #Bring in the basic math functions that are in basicmath.py and nickname that file as bmath
 import basicmath as bmath
 
-#This function from the old pykalc.py still prints our answer out
+#This function from the old pykalk.py still prints our answer out
 def printAnswer(s):
     print(s)
 
